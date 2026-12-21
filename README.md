@@ -4,6 +4,10 @@ A Java console application that models a Path of Exile style passive skill tree 
 
 Group assignment
 
+## My Contribution
+
+Group project with 4 members. I developed the core graph classes: `SkillTreeGraph`, `SkillNode` and its subclasses, and the `GraphADT` / `Traversable` interfaces.
+
 ## Features
 
 - Create graph: add and remove vertices (skill nodes) and edges (connections)
